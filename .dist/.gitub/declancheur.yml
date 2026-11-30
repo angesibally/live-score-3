@@ -1,0 +1,11 @@
+name  : declancheur
+ on:
+    push:
+      branches:[MAIN]
+  pull_dispatch :
+  workflow_dispatch:
+jobs :
+  info:
+    runs-on : ubuntu-latest
+    steps :
+      -run : echo "Evenement = ${{github.event_name}}",

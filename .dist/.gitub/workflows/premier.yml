@@ -1,0 +1,13 @@
+name: Premier work+low
+on:push:
+jobs:
+  bonjour:
+    runs-on: ubuntu-latest
+    steps:
+       - uses: actions/checkout@v6
+       - name: dire bonjoure
+         run: echo "Bonjour, le monde!"
+      -  name: dernier commit 
+         run : git log --oneline -1
+        
+       
